@@ -4,31 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "ce81b7cb03949589",
+        "id": "4209f58922035672",
         "type": "tabs",
         "children": [
           {
-            "id": "bc451e329d5ce537",
+            "id": "0e9a20828f9dcbec",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "1.0 Notes/Security +/1.0 Notes/Comptia_Testout/8.0 Network and Endpoint Securtity.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "8.0 Network and Endpoint Securtity"
+              "title": "New tab"
             }
           }
         ]
@@ -220,29 +206,36 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "bc451e329d5ce537",
+  "active": "0e9a20828f9dcbec",
   "lastOpenFiles": [
+    "1.0 Notes/Security +/1.0 Notes/Comptia_Testout/8.0 Network and Endpoint Securtity.md",
+    "transport layer security TLS.md",
+    "vpn virtual private network.md",
+    "remote access.md",
+    "WPA2 - Wi-Fi Protected Access 2.md",
+    "4.0 Key Terms_Concepts/SCP Secure Copy Protocol.md",
+    "4.0 Key Terms_Concepts/AES Galois Counter Mode Protocol.md",
+    "4.0 Key Terms_Concepts/RADIUS server - Remote Authentication Dial in user Service.md",
+    "4.0 Key Terms_Concepts/Simultaneous Authentication of equals.md",
+    "4.0 Key Terms_Concepts/pre-shared key (psk).md",
+    "4.0 Key Terms_Concepts/host - based firewalls.md",
+    "4.0 Key Terms_Concepts/DAC - Discretionary Access Controls.md",
+    "4.0 Key Terms_Concepts/FTPS FTP Secure.md",
+    "4.0 Key Terms_Concepts/Secure FTP.md",
+    "4.0 Key Terms_Concepts/SFTP Secure Shell File Transfer Protocol.md",
+    "4.0 Key Terms_Concepts/TFTP Trivial File Transfer Protocol.md",
+    "4.0 Key Terms_Concepts/FTP File Transfer Protocol.md",
+    "4.0 Key Terms_Concepts/deprovisioning.md",
+    "4.0 Key Terms_Concepts/provisioning.md",
     "2.0 Tools/README.md",
     "1.0 Notes/Security +/1.0 Notes/Comptia_Testout/7.0 Vulnerability Management.md",
-    "1.0 Notes/Security +/1.0 Notes/Comptia_Testout/8.0 Network and Endpoint Securtity.md",
     "4.0 Key Terms_Concepts/Zero Trust.md",
     "4.0 Key Terms_Concepts/REST - Representational State transfer.md",
     "4.0 Key Terms_Concepts/RBAC - role based access control.md",
     "4.0 Key Terms_Concepts/Attack Surface.md",
     "4.0 Key Terms_Concepts/non-repudiation.md",
-    "4.0 Key Terms_Concepts/AAA - Authentication-authorization and accounting.md",
-    "4.0 Key Terms_Concepts/subjects-principals.md",
-    "1.0 Notes/Security +/1.0 Notes/Comptia_Testout/5.0 Network Architecture.md",
     "8.0 Resource Bank/OSI Summary.png",
-    "Attack Surface.md",
-    "1.0 Notes/Security +/1.0 Notes/Comptia_Testout/4.0 Identity and Access Management.md",
-    "REST - Representational State transfer.md",
-    "RBAC - role based access control.md",
-    "Zero Trust.md",
-    "AAA - Authentication-authorization and accounting.md",
-    "AAA - Authentication/authorization and accounting.md",
     "AAA - Authentication",
-    "subjects-principals.md",
     "7.0 Artifacts/Lab_20_-_Troubleshoot_a_Wireless_Connection.pdf",
     "7.0 Artifacts/Lab_19_-_Examine_NAT_on_a_Wireless_Router.pdf",
     "7.0 Artifacts/Lab_18_-_Configure_Basic_Wireless_Security.pdf",
@@ -258,15 +251,8 @@
     "8.0 Resource Bank/Pasted image 20260625102232.png",
     "8.0 Resource Bank/Pasted image 20260625102021.png",
     "8.0 Resource Bank/Pasted image 20260625101833.png",
-    "1.0 Notes/Security +/1.0 Notes/Books/Sec+ Chapple/README.md",
     "2.0 Tools",
     "6.0 Labs",
-    "6.0 Artifacts/Untitled",
-    "1.0 Notes/Security +/1.0 Notes/Books/Sec+ Chapple/Lammle_CompTIA Network (Plus).md",
-    "1.0 Notes/Security +/1.0 Notes/Books/Sec+ Chapple/Chapple - Security+ Ch5.md",
-    "1.0 Notes/Security +/1.0 Notes/Books/Sec+ Chapple/Chapple - Security+ Ch4.md",
-    "1.0 Notes/Security +/1.0 Notes/Books/Sec+ Chapple/Chapple - Security+ Ch3.md",
-    "1.0 Notes/Security +/1.0 Notes/Books/Sec+ Chapple/Chapple - Security+ Ch2.md",
-    "1.0 Notes/Security +/1.0 Notes/Books/Sec+ Chapple/Chapple - Security+ Ch1.md"
+    "6.0 Artifacts/Untitled"
   ]
 }
